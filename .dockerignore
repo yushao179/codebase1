@@ -1,0 +1,54 @@
+# 忽略Python编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略虚拟环境
+venv/
+env/
+.env/
+
+# 忽略日志文件
+*.log
+logs/
+
+# 忽略IDE配置文件
+.idea/
+.vscode/
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 忽略构建文件
+build/
+dist/
+*.egg-info/
+
+# 忽略测试文件
+.pytest_cache/
+
+# 忽略临时文件
+tmp/
+temp/
+
+# 忽略大文件
+*.zip
+*.rar
+*.7z
+
+# 忽略数据库备份和SQL文件
+sql/
+*.sql
+*.sql.gz
+
+# 忽略README和配置文件
+README.md
+.gitignore
+Dockerfile
+.dockerignore
